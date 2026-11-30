@@ -21,6 +21,7 @@ Cybersecurity student at SUTECH. I build full-stack and IoT projects and I'm int
 ![JavaScript](https://img.shields.io/badge/JavaScript-0b0f1a?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0b0f1a?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![HTML5](https://img.shields.io/badge/HTML5-0b0f1a?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0b0f1a?style=for-the-badge&logo=css3&logoColor=1572B6)
 
 **Web / backend / deploy**<br>
 ![React](https://img.shields.io/badge/React-0b0f1a?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -30,6 +31,7 @@ Cybersecurity student at SUTECH. I build full-stack and IoT projects and I'm int
 ![Three.js](https://img.shields.io/badge/Three.js-0b0f1a?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0b0f1a?style=for-the-badge&logo=framer&logoColor=0055FF)
 ![pnpm](https://img.shields.io/badge/pnpm-0b0f1a?style=for-the-badge&logo=pnpm&logoColor=F69220)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-0b0f1a?style=for-the-badge&logo=cloudflare&logoColor=F38020)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-0b0f1a?style=for-the-badge&logo=cloudflare&logoColor=F38020)
 ![Vercel](https://img.shields.io/badge/Vercel-0b0f1a?style=for-the-badge&logo=vercel&logoColor=white)
 ![Fly.io](https://img.shields.io/badge/Fly.io-0b0f1a?style=for-the-badge&logo=flydotio&logoColor=8B5CF6)
@@ -49,6 +51,8 @@ Cybersecurity student at SUTECH. I build full-stack and IoT projects and I'm int
 
 **[SciLab](https://github.com/Ammarhossamalqahran/scilab)**: free bilingual (Arabic/English) virtual biology lab for Faculty of Science students. Virtual microscope with licensed specimens, practical exam practice, labelled schemas. React, TypeScript, Vite, Tailwind and Three.js on Cloudflare Workers.
 
+**[Al-Tawakol Steel](https://galva-altawakol.com/ar/)**: designed and built the bilingual (Arabic/English) website for Al-Tawakol Steel, a steel fabrication and hot-dip galvanizing company in 10th of Ramadan City, Egypt. Static HTML and CSS, served through Cloudflare.
+
 ## 📚 Learning
 
 Network security through the Palo Alto Networks Academy course.
@@ -56,3 +60,4 @@ Network security through the Palo Alto Networks Academy course.
 ## 📫 Find me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ammarhossamalqahran-0b0f1a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ammarhossamalqahran)
+
