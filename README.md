@@ -22,7 +22,7 @@ Cybersecurity student at SUTECH. I build full-stack and IoT projects and I'm int
 ![TypeScript](https://img.shields.io/badge/TypeScript-0b0f1a?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![HTML5](https://img.shields.io/badge/HTML5-0b0f1a?style=for-the-badge&logo=html5&logoColor=E34F26)
 
-**Web**<br>
+**Web / backend / deploy**<br>
 ![React](https://img.shields.io/badge/React-0b0f1a?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-0b0f1a?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-0b0f1a?style=for-the-badge&logo=vite&logoColor=646CFF)
@@ -34,10 +34,10 @@ Cybersecurity student at SUTECH. I build full-stack and IoT projects and I'm int
 ![Vercel](https://img.shields.io/badge/Vercel-0b0f1a?style=for-the-badge&logo=vercel&logoColor=white)
 ![Fly.io](https://img.shields.io/badge/Fly.io-0b0f1a?style=for-the-badge&logo=flydotio&logoColor=8B5CF6)
 ![Flask](https://img.shields.io/badge/Flask-0b0f1a?style=for-the-badge&logo=flask&logoColor=white)
-
-**IoT, systems and networking**<br>
 ![Docker](https://img.shields.io/badge/Docker-0b0f1a?style=for-the-badge&logo=docker&logoColor=2496ED)
 ![SQLite](https://img.shields.io/badge/SQLite-0b0f1a?style=for-the-badge&logo=sqlite&logoColor=003B57)
+
+**IoT, systems and networking**<br>
 ![ESP32](https://img.shields.io/badge/ESP32-0b0f1a?style=for-the-badge&logo=espressif&logoColor=E7352C)
 ![Linux](https://img.shields.io/badge/Linux-0b0f1a?style=for-the-badge&logo=linux&logoColor=FCC624)
 ![Cisco Packet Tracer](https://img.shields.io/badge/Packet_Tracer-0b0f1a?style=for-the-badge&logo=cisco&logoColor=1BA0D7)
