@@ -51,7 +51,11 @@ Cybersecurity student at SUTECH. I build full-stack and IoT projects and I'm int
 
 **[SciLab](https://github.com/Ammarhossamalqahran/scilab)**: free bilingual (Arabic/English) virtual biology lab for Faculty of Science students. Virtual microscope with licensed specimens, practical exam practice, labelled schemas. React, TypeScript, Vite, Tailwind and Three.js on Cloudflare Workers.
 
+**[SmartAttend](https://github.com/Ammarhossamalqahran/Smart)**: lecture attendance for universities. A doctor starts a live session, students check in on their phones with a rotating six-digit code or QR code, and the doctor watches the roster fill in live and exports it as Excel. Flask and SQLite in Docker, deployed on Fly.io.
+
 **[Al-Tawakol Steel](https://galva-altawakol.com/ar/)**: designed and built the bilingual (Arabic/English) website for Al-Tawakol Steel, a steel fabrication and hot-dip galvanizing company in 10th of Ramadan City, Egypt. Static HTML and CSS, served through Cloudflare.
+
+**[Ofoq Student Club](https://linktr.ee/ofoq.su.tech)**: vice president of the Ofoq student club at SUTECH. Ran its annual sponsor outreach and produced its event and print material, including the Traverse Summit booth and pitch material, posters and logo stickers.
 
 ## 📚 Learning
 
@@ -60,4 +64,5 @@ Network security through the Palo Alto Networks Academy course.
 ## 📫 Find me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ammarhossamalqahran-0b0f1a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ammarhossamalqahran)
+
 
