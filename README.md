@@ -31,8 +31,13 @@ Cybersecurity student at SUTECH. I build full-stack and IoT projects and I'm int
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0b0f1a?style=for-the-badge&logo=framer&logoColor=0055FF)
 ![pnpm](https://img.shields.io/badge/pnpm-0b0f1a?style=for-the-badge&logo=pnpm&logoColor=F69220)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-0b0f1a?style=for-the-badge&logo=cloudflare&logoColor=F38020)
+![Vercel](https://img.shields.io/badge/Vercel-0b0f1a?style=for-the-badge&logo=vercel&logoColor=white)
+![Fly.io](https://img.shields.io/badge/Fly.io-0b0f1a?style=for-the-badge&logo=flydotio&logoColor=8B5CF6)
+![Flask](https://img.shields.io/badge/Flask-0b0f1a?style=for-the-badge&logo=flask&logoColor=white)
 
 **IoT, systems and networking**<br>
+![Docker](https://img.shields.io/badge/Docker-0b0f1a?style=for-the-badge&logo=docker&logoColor=2496ED)
+![SQLite](https://img.shields.io/badge/SQLite-0b0f1a?style=for-the-badge&logo=sqlite&logoColor=003B57)
 ![ESP32](https://img.shields.io/badge/ESP32-0b0f1a?style=for-the-badge&logo=espressif&logoColor=E7352C)
 ![Linux](https://img.shields.io/badge/Linux-0b0f1a?style=for-the-badge&logo=linux&logoColor=FCC624)
 ![Cisco Packet Tracer](https://img.shields.io/badge/Packet_Tracer-0b0f1a?style=for-the-badge&logo=cisco&logoColor=1BA0D7)
