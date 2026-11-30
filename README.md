@@ -57,7 +57,7 @@ Cybersecurity student at SUTECH. I build full-stack and IoT projects and I'm int
 
 **[Ofoq Student Club](https://linktr.ee/ofoq.su.tech)**: vice president of the Ofoq student club at SUTECH. Ran its annual sponsor outreach and produced its event and print material, including the Traverse Summit booth and pitch material, posters and logo stickers.
 
-**Nova Club**: vice president of the Nova club.
+**Nova Student Club**: vice president of the Nova student club at SUTECH, running the club end to end.
 
 ## 📚 Learning
 
