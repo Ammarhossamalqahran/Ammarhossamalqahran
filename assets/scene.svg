@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070f"/><stop offset="1" stop-color="#1a0b2e"/></linearGradient>
+<linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06202b"/><stop offset="1" stop-color="#0a0f1c"/></linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="screen"><rect x="300" y="50" width="300" height="165" rx="6"/></clipPath>
+</defs>
+<rect width="900" height="300" rx="14" fill="url(#bg)"/>
+<g stroke="#00f0ff" stroke-opacity="0.07"><path d="M0 250H900M0 220H900M0 190H900"/></g>
+<!-- shield left -->
+<g transform="translate(110 150)" filter="url(#glow)">
+<path d="M0 -80 L60 -55 V10 C60 55 25 80 0 92 C-25 80 -60 55 -60 10 V-55Z" fill="#0b1a2b" stroke="#00f0ff" stroke-width="3"><animate attributeName="stroke" values="#00f0ff;#ff2bd6;#00f0ff" dur="5s" repeatCount="indefinite"/></path>
+<rect x="-18" y="-8" width="36" height="30" rx="4" fill="#00f0ff"/>
+<path d="M-11 -8 V-20 a11 11 0 0 1 22 0 V-8" fill="none" stroke="#00f0ff" stroke-width="5"/>
+<circle cx="0" cy="7" r="4" fill="#05070f"/>
+</g>
+<!-- laptop -->
+<rect x="290" y="40" width="320" height="185" rx="10" fill="#101827" stroke="#2b3a55" stroke-width="3"/>
+<rect x="300" y="50" width="300" height="165" rx="6" fill="url(#scr)"/>
+<g clip-path="url(#screen)" font-family="Courier New,monospace" font-size="14">
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -84" dur="6s" repeatCount="indefinite"/>
+<text x="312" y="72" fill="#7df9ff">$ nmap -sV target.lab</text>
+<text x="312" y="94" fill="#3fb950">&gt; scanning ports...</text>
+<text x="312" y="116" fill="#f2cc60">const lab = await load();</text>
+<text x="312" y="138" fill="#ff7b72">if (secure) deploy();</text>
+<text x="312" y="160" fill="#a5b4fc">import React from 'react';</text>
+<text x="312" y="182" fill="#3fb950">&gt; build passed</text>
+<text x="312" y="204" fill="#7df9ff">$ ping 192.168.1.1</text>
+<text x="312" y="226" fill="#f2cc60">&gt; reply from 192.168.1.1</text>
+<text x="312" y="248" fill="#ff7b72">while (learning) grow();</text>
+<text x="312" y="270" fill="#7df9ff">$ _</text>
+</g></g>
+<rect x="250" y="225" width="400" height="14" rx="7" fill="#1b2638"/>
+<rect x="400" y="225" width="100" height="5" rx="2" fill="#0b0f1a"/>
+<!-- chip right -->
+<g transform="translate(740 150)" filter="url(#glow)" stroke="#00f0ff" stroke-width="3" fill="#0b1a2b">
+<rect x="-45" y="-45" width="90" height="90" rx="8"/>
+<g stroke-width="3"><path d="M-25 -45v-25M0 -45v-25M25 -45v-25M-25 45v25M0 45v25M25 45v25M-45 -25h-25M-45 0h-25M-45 25h-25M45 -25h25M45 0h25M45 25h25"/></g>
+<text x="0" y="8" text-anchor="middle" font-family="Courier New,monospace" font-size="22" fill="#ff2bd6" stroke="none">ESP32</text>
+<circle cx="-30" cy="-30" r="4" fill="#3fb950" stroke="none"><animate attributeName="opacity" values="1;0.1;1" dur="1.2s" repeatCount="indefinite"/></circle>
+</g>
+<g font-family="Courier New,monospace" font-size="16" fill="#00f0ff" opacity="0.6">
+<text x="30" y="30">01101</text><text x="820" y="40">10010</text><text x="680" y="280">0110</text><text x="170" y="280">1011</text>
+<animate attributeName="opacity" values="0.2;0.7;0.2" dur="4s" repeatCount="indefinite"/></g>
+</svg>
